@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "prebuild": "node scripts/generate-data.js",
     "build": "next build && node scripts/copy-well-known.js",
     "dev": "next dev -p 9002",
     "dev:turbo": "next dev --turbopack -p 9002",
